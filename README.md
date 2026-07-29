@@ -76,4 +76,4 @@ Improving error logging
 Adding a user interface or API layer
 Handling larger datasets more efficiently
 
-The goal is to first build a clear, working solution and then improve the design as new requirements appear.
+The goal is to first build a clear, working solution and then improve the design.
